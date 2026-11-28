@@ -1,0 +1,43 @@
+.catalog-page__header {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 1.5rem;
+}
+
+.catalog-page__header h1 {
+  margin: 0 0 0.25rem;
+  color: #0f172a;
+}
+
+.catalog-page__header p {
+  margin: 0;
+  color: #64748b;
+}
+
+.catalog-page__grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 1.25rem;
+}
+
+.catalog-page__count {
+  margin: 0 0 0.75rem;
+  color: #64748b;
+  font-size: 0.9rem;
+}
+
+.catalog-page__empty,
+.catalog-page__warning {
+  padding: 2rem;
+  text-align: center;
+  color: #64748b;
+  border: 2px dashed #cbd5e1;
+  border-radius: 12px;
+}
+
+.catalog-page__warning {
+  color: #b45309;
+  border-color: #fcd34d;
+}
