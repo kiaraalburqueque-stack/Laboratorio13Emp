@@ -1,0 +1,22 @@
+# Python / Django
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+backend/.env
+backend/db.sqlite3
+backend/media/
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+frontend/.env
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Entregable (se sube al campus, no al repo)
+*.docx
